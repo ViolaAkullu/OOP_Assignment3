@@ -1,0 +1,149 @@
+[
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S.DOLLAR\/UGANDA SHILLINGS (UGX)",
+        "U.S DOLLAR":1.0,
+        "BUYING RATE (UGX)":3471.95,
+        "SELLING RATE (UGX)":3481.95
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"POUND STERLING (GBP)\/U.S. DOLLAR",
+        "U.S DOLLAR":1.3152,
+        "BUYING RATE (UGX)":4566.30864,
+        "SELLING RATE (UGX)":4579.46064
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/SWISS FRANC (CHF)",
+        "U.S DOLLAR":0.80175,
+        "BUYING RATE (UGX)":4330.464609,
+        "SELLING RATE (UGX)":4342.937325
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/JAPANESE YEN (JPY)",
+        "U.S DOLLAR":153.885,
+        "BUYING RATE (UGX)":22.5619781,
+        "SELLING RATE (UGX)":22.62696169
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"SDR\/U.S. DOLLAR",
+        "U.S DOLLAR":1.360005,
+        "BUYING RATE (UGX)":4721.86936,
+        "SELLING RATE (UGX)":4735.46941
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"AUSTRALIAN DOLLAR (AUD)\/U.S DOLLAR",
+        "U.S DOLLAR":0.6544,
+        "BUYING RATE (UGX)":2272.04408,
+        "SELLING RATE (UGX)":2278.58808
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/CANADIAN DOLLAR (CAD)",
+        "U.S DOLLAR":1.39895,
+        "BUYING RATE (UGX)":2481.825655,
+        "SELLING RATE (UGX)":2488.973873
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/SWEDISH KRONE (SEK)",
+        "U.S DOLLAR":9.44125,
+        "BUYING RATE (UGX)":367.7426188,
+        "SELLING RATE (UGX)":368.8018006
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/NORWEGIAN KRONE (NOK)",
+        "U.S DOLLAR":10.0578,
+        "BUYING RATE (UGX)":345.1997455,
+        "SELLING RATE (UGX)":346.1939987
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/DANISH KRONE (DKK)",
+        "U.S DOLLAR":6.4551,
+        "BUYING RATE (UGX)":537.8615358,
+        "SELLING RATE (UGX)":539.4106985
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"EURO\/US DOLLAR",
+        "U.S DOLLAR":1.1568,
+        "BUYING RATE (UGX)":4016.35176,
+        "SELLING RATE (UGX)":4027.91976
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"NEWZEALAND DOLLAR (NZD)\/U.S.DOLLAR",
+        "U.S DOLLAR":0.57255,
+        "BUYING RATE (UGX)":1987.864973,
+        "SELLING RATE (UGX)":1993.590473
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/KENYA SHILLINGS (KES)",
+        "U.S DOLLAR":129.2,
+        "BUYING RATE (UGX)":26.87267802,
+        "SELLING RATE (UGX)":26.9500774
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/TANZANIA SHILLINGS (TZS)",
+        "U.S DOLLAR":2460.0,
+        "BUYING RATE (UGX)":1.411361789,
+        "SELLING RATE (UGX)":1.415426829
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/INDIAN RUPEE (INR)",
+        "U.S DOLLAR":88.7225,
+        "BUYING RATE (UGX)":39.132689,
+        "SELLING RATE (UGX)":39.24539998
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"GOLD (XAU)\/U.S. DOLLAR",
+        "U.S DOLLAR":4009.316,
+        "BUYING RATE (UGX)":13920144.6899999995,
+        "SELLING RATE (UGX)":13960237.8499999996
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/SAUDI RIYAL (SAR)",
+        "U.S DOLLAR":3.7502,
+        "BUYING RATE (UGX)":925.8039571,
+        "SELLING RATE (UGX)":928.4704816
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/SOUTH KOREAN WON (KRW)",
+        "U.S DOLLAR":1426.3,
+        "BUYING RATE (UGX)":2.434235434,
+        "SELLING RATE (UGX)":2.441246582
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"KUWAITI DINAR (KWD)\/U.S. DOLLAR",
+        "U.S DOLLAR":3.258921297,
+        "BUYING RATE (UGX)":11314.8118,
+        "SELLING RATE (UGX)":11347.40101
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/CHINA YUAN (CNY)",
+        "U.S DOLLAR":7.1095,
+        "BUYING RATE (UGX)":488.3536114,
+        "SELLING RATE (UGX)":489.76018
+    },
+    {
+        "DATE":"31\/10\/2025",
+        "CURRENCY":"U.S. DOLLAR\/EMIRATI DIRHAM (AED)",
+        "U.S DOLLAR":3.673,
+        "BUYING RATE (UGX)":945.262728,
+        "SELLING RATE (UGX)":947.9852981
+    }
+]
